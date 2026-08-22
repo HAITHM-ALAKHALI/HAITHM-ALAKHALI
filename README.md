@@ -27,10 +27,8 @@
 
 ```yaml
 Name:        Haithm Al-Akhali (هيثم عبدالوالي الاكحلي)
-Location:    Sana'a, Yemen
 Education:   BSc Computer Science — Sana'a University
 Focus:       Full-Stack Development • Networking • Software Engineering
-Languages:   Arabic (Native) • English (B2 Upper-Intermediate)
 ```
 
 <table>
