@@ -211,8 +211,8 @@ Focus:       Full-Stack Development • Networking • Software Engineering
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=HAITHM-ALAKHALI&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0a0a1a&title_color=a78bfa&icon_color=7c3aed&text_color=c4b5fd&ring_color=7c3aed" />
-<img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=HAITHM-ALAKHALI&layout=compact&theme=tokyonight&hide_border=true&bg_color=0a0a1a&title_color=a78bfa&text_color=c4b5fd" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=HAITHM-ALAKHALI&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0a0a1a&title_color=a78bfa&icon_color=7c3aed&text_color=c4b5fd&ring_color=7c3aed" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HAITHM-ALAKHALI&layout=compact&theme=tokyonight&hide_border=true&bg_color=0a0a1a&title_color=a78bfa&text_color=c4b5fd" />
 
 </div>
 
@@ -226,20 +226,6 @@ Focus:       Full-Stack Development • Networking • Software Engineering
 
 <div align="center">
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=HAITHM-ALAKHALI&bg_color=0a0a1a&color=a78bfa&line=7c3aed&point=c4b5fd&area=true&area_color=7c3aed&hide_border=true" width="95%"/>
-</div>
-
-<!-- ═══════════════════ DIVIDER ═══════════════════ -->
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-## 🐍 Contribution Graph
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HAITHM-ALAKHALI/HAITHM-ALAKHALI/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HAITHM-ALAKHALI/HAITHM-ALAKHALI/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/HAITHM-ALAKHALI/HAITHM-ALAKHALI/output/github-snake-dark.svg" />
-</picture>
 </div>
 
 <!-- ═══════════════════ DIVIDER ═══════════════════ -->
