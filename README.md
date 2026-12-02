@@ -1,264 +1,145 @@
 <div align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:11151A,100:181F26&amp;height=190&amp;text=Haithm%20Abdulwali%20Al-Akhali&amp;fontSize=36&amp;fontColor=EAEBE6&amp;fontAlignY=40&amp;desc=TECHNICAL%20GENERALIST%20ENGINEER&amp;descSize=16&amp;descAlignY=67&amp;descColor=C4A858"
+    width="100%"
+    alt="Haithm Abdulwali Al-Akhali — Technical Generalist Engineer"
+  />
 
-<!-- ═══════════════════ HEADER BANNER ═══════════════════ -->
+  <p>
+    Computer Science student working across <strong>full-stack software, applied AI, and human-computer interaction</strong>.<br/>
+    I turn complex problems into complete systems through thoughtful architecture, practical implementation, and evidence-driven iteration.
+  </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a1a,50:7c3aed,100:a78bfa&height=220&section=header&text=Haithm%20Al-Akhali&fontSize=52&fontColor=ffffff&fontAlignY=35&desc=هيثم%20الاكحلي%20•%20Full-Stack%20Developer&descSize=18&descAlignY=55&descColor=c4b5fd&animation=fadeIn" width="100%"/>
-
-<!-- ═══════════════════ TYPING SVG ═══════════════════ -->
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=520&lines=Computer+Science+Student+%40+Sana'a+University;Full-Stack+Developer+%7C+React+%2B+PHP;CCNA+Certified+Network+Associate;Building+Scalable+Web+Applications" alt="Typing SVG" />
-
-<!-- ═══════════════════ SOCIAL BADGES ═══════════════════ -->
-
-<br/>
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-7c3aed?style=for-the-badge&logo=vercel&logoColor=white)](https://haithm-al-akhali.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/haithm-al-akhali-8b09552a9/)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:haithmabdulwali.alakhali@gmail.com)
-[![GitHub](https://img.shields.io/github/followers/HAITHM-ALAKHALI?style=for-the-badge&logo=github&logoColor=white&label=Follow&color=171717)](https://github.com/HAITHM-ALAKHALI)
-
+  <a href="https://haithm-al-akhali.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-C4A858?style=flat-square&amp;logo=googlechrome&amp;logoColor=11151A" alt="Personal portfolio"/>
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/haithm-al-akhali-8b09552a9/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn profile"/>
+  </a>
+  &nbsp;
+  <a href="https://github.com/HAITHM-ALAKHALI">
+    <img src="https://img.shields.io/badge/GitHub-181F26?style=flat-square&amp;logo=github&amp;logoColor=EAEBE6" alt="GitHub profile"/>
+  </a>
 </div>
 
-<!-- ═══════════════════ DIVIDER ═══════════════════ -->
+---
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+## 01 — Engineering Profile
 
-## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> &nbsp;About Me
+I am a Computer Science student at **Sana'a University** interested in how software layers fit together: user interfaces, APIs, data models, intelligent services, and the people who use them. My work spans full-stack product development, applied machine learning, computer vision, data analytics, and human-computer interaction.
 
-```yaml
-Name:        Haithm Al-Akhali (هيثم عبدالوالي الاكحلي)
-Education:   BSc Computer Science — Sana'a University
-Focus:       Full-Stack Development • Networking • Software Engineering
-```
+I approach engineering by understanding the problem and its constraints, designing appropriate abstractions, and validating the result through implementation, measurement, and iteration. I am particularly interested in combining software engineering with applied AI to build practical, research-informed products—not isolated demos or technology-specific solutions.
 
-<table>
-<tr>
-<td width="50%">
+---
 
-- 🎓 **Computer Science Student** at Sana'a University
-- 📡 **CCNA Certified** — Routing, Switching & Wireless
-- ⚛️ Building production apps with **React**, **TypeScript** & **PHP**
-- 🛠️ Experienced in **RESTful APIs**, **MySQL**, **Supabase**
+## 02 — Technical Expertise
 
-</td>
-<td width="50%">
+| Domain | Technologies and engineering practice |
+|:---|:---|
+| **Product & Frontend** | React · TypeScript · JavaScript · HTML5 · CSS3 · Tailwind CSS · Vite · Responsive UI · PWA |
+| **Backend & Architecture** | PHP · Laravel · REST APIs · JWT authentication · Modular service design |
+| **AI & Computer Vision** | Python · OpenCV · MediaPipe · scikit-learn · NumPy · RBF-SVM · Feature normalization · Model evaluation |
+| **Data & Analytics** | MySQL · PostgreSQL · Supabase · Power BI · Power Query (M) · DAX · ETL |
+| **Foundations & Tools** | C++ · Object-oriented programming · Algorithms · Git · GitHub |
 
-- 🏆 **HP LIFE Ambassador** — HP Foundation
-- 🏅 **Google Developers** badge holder
-- 💼 Managed **150+ repeat clients** as a freelance designer
-- 🚀 Passionate about performance optimization & clean code
+*Depth varies by domain. Node.js, Express.js, Prisma ORM, Docker, and VPS deployment reflect verified training in a 120-hour full-stack bootcamp rather than claims of equal production proficiency.*
 
-</td>
-</tr>
-</table>
+---
 
-<!-- ═══════════════════ DIVIDER ═══════════════════ -->
+## 03 — Selected Engineering Work
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+### [AI-Powered Virtual Mouse Agent](https://github.com/HAITHM-ALAKHALI/virtual_mouse)
 
-## 🛠️ Tech Stack
+A real-time, touchless desktop interaction system that translates hand landmarks and gestures into operating-system pointer actions.
 
-<div align="center">
+- **Engineering problem:** Maintain stable, intentional interaction despite hand jitter, tracking loss, gesture ambiguity, and frame-rate-dependent event repetition.
+- **Technical approach:** MediaPipe landmark extraction, 42D anatomical normalization, RBF-SVM classification, adaptive smoothing, rule-based event dispatching, and asynchronous telemetry for runtime auditing.
+- **Core technologies:** `Python` `OpenCV` `MediaPipe` `scikit-learn` `NumPy` `CustomTkinter`
 
-### 💻 Languages & Core
-<img src="https://skillicons.dev/icons?i=ts,js,php,python,cpp,html,css&theme=dark" />
+[Repository](https://github.com/HAITHM-ALAKHALI/virtual_mouse) · [Case study & demo](https://haithm-al-akhali.vercel.app/projects/virtual-mouse)
 
-### ⚡ Frameworks & Libraries
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind,supabase&theme=dark" />
+### [Drasty — University Academic Resource Platform](https://github.com/HAITHM-ALAKHALI/University-Academic-Resource-Platform)
 
-### 🗄️ Databases & Backend
-<img src="https://skillicons.dev/icons?i=mysql,postgres&theme=dark" />
+A full-stack academic resource system with distinct student browsing and administrator management experiences.
 
-### 🔧 Tools & Platforms
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&theme=dark" />
+- **Engineering problem:** Organize academic materials and management workflows across departments, levels, semesters, courses, instructors, and resource types.
+- **Technical approach:** A modular React/TypeScript client with lazy-loaded experiences and query-driven services, backed by a Laravel REST API with JWT-protected write operations and API feature tests.
+- **Core technologies:** `React` `TypeScript` `Tailwind CSS` `TanStack Query` `Laravel` `PHP` `JWT`
 
-</div>
+[Frontend repository](https://github.com/HAITHM-ALAKHALI/University-Academic-Resource-Platform) · [API repository](https://github.com/HAITHM-ALAKHALI/Drasty_BE) · [Live frontend](https://academic-resource-platform-eight.vercel.app)
 
-<br/>
+### [HR Analytics Dashboard](https://github.com/HAITHM-ALAKHALI/HR-Analytics-PowerBI-Dashboard)
 
-> **Core Competencies:** Full-Stack Development · OOP · RESTful API Design · Database Architecture · Responsive UI/UX · PWA · SEO Optimization · SDLC
+An interactive business-intelligence report for exploring workforce demographics, compensation tiers, and employee attrition.
 
-<!-- ═══════════════════ DIVIDER ═══════════════════ -->
+- **Engineering problem:** Transform raw HR records into a consistent analytical model with understandable metrics and useful interactive breakdowns.
+- **Technical approach:** Power Query cleaning and deduplication, DAX measures, interactive department and age-group filters, and documentation that makes metric definitions and analytical limitations explicit.
+- **Core technologies:** `Power BI` `Power Query (M)` `DAX` `TMDL` `CSV`
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+[Repository](https://github.com/HAITHM-ALAKHALI/HR-Analytics-PowerBI-Dashboard) · [Demo video](https://github.com/HAITHM-ALAKHALI/HR-Analytics-PowerBI-Dashboard/blob/main/assets/HR%20ANALYTICS%20DASHBOARD.mp4)
 
-## 📌 Featured Projects
+### [Magic Square Game](https://github.com/HAITHM-ALAKHALI/Magic-Square)
 
-<table>
-<tr>
-<td width="50%">
+An interactive mathematical puzzle with dynamically generated grids and immediate rule validation.
 
-### 🏢 [Itqan | Book Design Studio](https://itqanbooksar.vercel.app/)
-> High-performance full-stack platform for a book design studio
+- **Engineering problem:** Enforce magic-square constraints across multiple grid sizes while providing clear, responsive input feedback.
+- **Technical approach:** Dynamic 3×3–9×9 grid generation, magic-constant calculation, row/column/diagonal validation, and duplicate and integer-input checks.
+- **Core technologies:** `JavaScript (ES6+)` `Algorithms` `HTML5` `CSS3`
 
-**Stack:** `React` `TypeScript` `Supabase` `Vite` `TailwindCSS` `PWA`
+[Repository](https://github.com/HAITHM-ALAKHALI/Magic-Square) · [Live demo](https://haithm-alakhali.github.io/Magic-Square/)
 
-✦ Integrated order management system<br/>
-✦ Supabase backend with real-time data<br/>
-✦ SEO-friendly architecture + PWA offline support<br/>
-✦ Mobile-first responsive design
+---
 
-</td>
-<td width="50%">
+## 04 — Research & Open Artifacts
 
-### 🌐 [Professional Portfolio](https://haithm-al-akhali.vercel.app/)
-> Modern responsive portfolio with dynamic Spotlight UI effect
+### [A Hybrid Architecture for Vision-Based Virtual Mouse Systems](https://doi.org/10.20944/preprints202610.3077.v3)
 
-**Stack:** `React` `Vite` `React Router` `CSS3` `PWA`
+*Normalized Gesture Classification and Rule-Based OS Event Dispatching*<br/>
+**Haithm Abdulwali Al-Akhali · Preprints.org · Preprint v3 · Posted 5 November 2026 · Not peer-reviewed**
 
-✦ Dynamic spotlight gradient UI effect<br/>
-✦ **95+ PageSpeed** score<br/>
-✦ Load time reduced by **40%** via code splitting<br/>
-✦ Automated routing for certifications
+The research investigates how probabilistic gesture classification can be combined with deterministic operating-system constraints to produce more stable vision-based pointing interactions.
 
-</td>
-</tr>
-<tr>
-<td width="50%">
+- **Contribution:** A hybrid architecture spanning normalized hand-landmark features, RBF-SVM inference, smoothing, state-based action dispatching, and millisecond-resolution telemetry.
+- **Evaluation:** 10,008 development instances across six gesture classes; the paper reports **98.10% stratified sample-level accuracy**, **87.86% zero-shot cross-subject accuracy**, and **0.717 ms isolated SVM inference latency**.
+- **Open artifacts:** Source implementation, benchmark data, evaluation scripts, trained model, telemetry logs, and an archival software record.
 
-### 🍽️ [Restaurant Website](https://novarestaurant.liveblog365.com/)
-> Production-ready full restaurant system with admin dashboard
+[Preprint & DOI](https://doi.org/10.20944/preprints202610.3077.v3) · [Code](https://github.com/HAITHM-ALAKHALI/virtual_mouse) · [Kaggle dataset](https://www.kaggle.com/datasets/haithmalakhali/virtual-mouse-landmarks) · [Zenodo archive](https://doi.org/10.5281/zenodo.23773654)
 
-**Stack:** `PHP` `MySQL` `HTML5` `CSS3`
+---
 
-✦ Dynamic menu + add-to-cart & checkout system<br/>
-✦ User auth + admin dashboard for CRUD ops<br/>
-✦ Normalized DB with **5+ tables**<br/>
-✦ RESTful PHP API reduced update time by **60%**
+## 05 — Credentials & Recognition
 
-</td>
-<td width="50%">
+### Selected certifications
 
-### 🧩 [Magic Square Game](https://haithm-alakhali.github.io/Magic-Square)
-> Interactive math puzzle with dynamic grid generation
+| Credential | Issuer | Verification |
+|:---|:---|:---|
+| CCNA: Introduction to Networks and Switching | General Telecommunication Institute | [Certificate](https://drive.google.com/file/d/1vEd75fiDAOCr5Bbmaw-GE38kKSRX6mp3/view?usp=sharing) |
+| CCNA: Routing and Wireless Essentials | General Telecommunication Institute | [Certificate](https://drive.google.com/file/d/19WrAXnbrgd0bA1zFlgyy5k8RghqhRvN2/view?usp=sharing) |
+| CCNA: Enterprise Networking, Security, and Automation | The Open University Cisco ITC · Cisco Networking Academy | [Badge](https://www.credly.com/badges/6f55d213-1bc8-4c7b-8891-0bffb4c09458/public_url) |
+| Professional Full Stack Developers — 120-hour bootcamp | Sana'a University, Faculty of Computer and Information Technology | [Certificate](https://drive.google.com/file/d/1Awh3N9wU28uopPlntQpg5xBkKxmrYMC9/view?usp=sharing) |
+| Introduction to Software Engineering — November 2025 | IBM · Coursera | [Certificate](https://coursera.org/verify/6R7B12UXS4BQ) |
+| Building Web Applications in PHP — April 2026 | University of Michigan · Coursera | [Certificate](https://coursera.org/verify/2BR01KYON6FQ) |
+| Supervised Machine Learning: Regression and Classification — September 2026 | DeepLearning.AI & Stanford Online · Coursera | [Certificate](https://coursera.org/verify/JK4IYTJ4TOFN) |
 
-**Stack:** `JavaScript (ES6+)` `Algorithms`
+### Recognition
 
-✦ Dynamic grid generation (3×3 → 9×9)<br/>
-✦ Real-time validation engine<br/>
-✦ Clean vanilla JS architecture<br/>
+- **[HP LIFE Ambassador](https://www.life-global.org/en/badges/1db24fb7-ee32-4318-852e-bd21f8d0e901)** — HP Foundation, April 2026; selected to promote digital literacy, entrepreneurship, and practical career skills among students.
+- **[Sana'a Tech Exhibition 2024](https://drive.google.com/file/d/1xpCAm_7NmnmwDU5RY7qcJuDzstgT3Ep0/view?usp=sharing)** — Sana'a University, November 2024; participated in a competitive 48-hour programming event.
 
-[![Live](https://img.shields.io/badge/Live_Demo-7c3aed?style=flat-square&logo=googlechrome&logoColor=white)](https://haithm-alakhali.github.io/Magic-Square) [![Repo](https://img.shields.io/badge/Source_Code-171717?style=flat-square&logo=github&logoColor=white)](https://github.com/HAITHM-ALAKHALI/Magic-Square)
+---
 
-</td>
-</tr>
-<tr>
-<td width="50%">
+## 06 — Current Focus
 
-### 🛒 [Online Store — Python OOP](https://github.com/HAITHM-ALAKHALI/Python-OOP-Online-Store)
-> E-commerce console engine with OOP architecture
+- **Full-stack architecture:** Building modular products with clear service boundaries, robust authentication, and well-defined data models.
+- **Applied AI & HCI:** Developing and evaluating computer-vision interactions with attention to latency, stability, generalization, and reproducibility.
+- **Complete product engineering:** Connecting implementation with usable interfaces, technical documentation, deployment, and empirical validation.
+- **Research-informed development:** Using experiments and open artifacts to turn technical questions into practical engineering knowledge.
 
-**Stack:** `Python` `OOP`
+---
 
-✦ 6+ core architecture classes<br/>
-✦ Reduced code redundancy by **50%** using inheritance<br/>
-✦ Clean separation of concerns
+## 07 — Connect
 
-</td>
-<td width="50%">
+Explore my work or follow my research and engineering activity:
 
-### 🛍️ [Console Store — C++](https://github.com/HAITHM-ALAKHALI/Online-Store)
-> File-based storage backend system
-
-**Stack:** `C++` `Data Structures`
-
-✦ Robust file I/O handling<br/>
-✦ Focus on data structures & algorithms<br/>
-✦ Modular, extensible design
-
-</td>
-</tr>
-</table>
-
-<!-- ═══════════════════ DIVIDER ═══════════════════ -->
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-## 🏆 Certifications
-
-<div align="center">
-
-| Badge | Certification | Issuer |
-|:---:|:---|:---|
-| 📡 | **CCNA: Introduction to Networks** | General Telecommunication Institute |
-| 📡 | **CCNA: Switching, Routing and Wireless Essentials** | General Telecommunication Institute |
-| ⚛️ | **React Basics** | Meta (Coursera) |
-| 💻 | **Building Web Applications in PHP** | University of Michigan (Coursera) |
-| 🧠 | **Introduction to Software Engineering** | IBM (Coursera) |
-| 🤖 | **Introduction to Artificial Intelligence (AI)** | IBM (Coursera) |
-| ⚡ | **Start Writing Prompts like a Pro** | Google (Coursera) |
-
-</div>
-
-## 🏅 Achievements
-
-<div align="center">
-
-| Year | Achievement | Organization |
-|:---:|:---|:---|
-| 2026 | 🔵 **Chrome DevTools User** — Google Developers badge for debugging & frontend optimization | Google for Developers |
-| 2026 | 🔵 **Code Whisperer** — Badge for efficient dev tooling & coding assistance workflows | Google for Developers |
-| 2026 | 📣 **HP LIFE Ambassador** — Leading digital literacy & entrepreneurship initiatives | HP Foundation |
-| 2024 | 💻 **Sana'a Tech Exhibition** — Competitive 48-hour programming hackathon | Sana'a University |
-
-</div>
-
-<!-- ═══════════════════ DIVIDER ═══════════════════ -->
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=HAITHM-ALAKHALI&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0a0a1a&title_color=a78bfa&icon_color=7c3aed&text_color=c4b5fd&ring_color=7c3aed" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HAITHM-ALAKHALI&layout=compact&theme=tokyonight&hide_border=true&bg_color=0a0a1a&title_color=a78bfa&text_color=c4b5fd" />
-
-</div>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=HAITHM-ALAKHALI&theme=tokyonight&hide_border=true&background=0A0A1A&ring=7C3AED&fire=A78BFA&currStreakLabel=C4B5FD&sideLabels=A78BFA&dates=6B7280" />
-
-</div>
-
-<br/>
-
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=HAITHM-ALAKHALI&bg_color=0a0a1a&color=a78bfa&line=7c3aed&point=c4b5fd&area=true&area_color=7c3aed&hide_border=true" width="95%"/>
-</div>
-
-<!-- ═══════════════════ DIVIDER ═══════════════════ -->
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-## 📫 Let's Connect!
-
-<div align="center">
-
-<a href="https://haithm-al-akhali.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-7c3aed?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/haithm-al-akhali-8b09552a9/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:haithmabdulwali.alakhali@gmail.com">
-<img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://github.com/HAITHM-ALAKHALI">
-<img src="https://img.shields.io/badge/GitHub-171717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=HAITHM-ALAKHALI&style=for-the-badge&color=7c3aed&label=Profile+Views" />
-
-<br/><br/>
-
-### ⭐ Thanks for stopping by! &nbsp; شكراً لزيارتك لملفي الشخصي &nbsp; ⭐
-
-</div>
-
-<!-- ═══════════════════ FOOTER WAVE ═══════════════════ -->
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a78bfa,50:7c3aed,100:0a0a1a&height=120&section=footer" width="100%"/>
+**[Portfolio](https://haithm-al-akhali.vercel.app/)** · **[LinkedIn](https://www.linkedin.com/in/haithm-al-akhali-8b09552a9/)** · **[GitHub](https://github.com/HAITHM-ALAKHALI)** · **[Kaggle](https://www.kaggle.com/haithmalakhali)** · **[ORCID](https://orcid.org/0009-0001-5625-4312)**
