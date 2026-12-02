@@ -2,8 +2,8 @@
   <sub>ENGINEERING DOSSIER / 2026</sub>
 
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&amp;color=0:080A0D,100:171D23&amp;height=190&amp;text=Haithm%20Al-Akhali&amp;fontFamily=Georgia&amp;fontSize=56&amp;fontColor=EDEAE2&amp;fontAlignY=50&amp;animation=fadeIn"/>
-    <img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:F5F2E9,100:E9E3D6&amp;height=190&amp;text=Haithm%20Al-Akhali&amp;fontFamily=Georgia&amp;fontSize=56&amp;fontColor=12161B&amp;fontAlignY=50&amp;animation=fadeIn" width="100%" alt="Haithm Al-Akhali — Technical Generalist Engineer"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&amp;color=0:080A0D%2C100:171D23&amp;height=190&amp;text=Haithm%20Al-Akhali&amp;fontFamily=Georgia&amp;fontSize=56&amp;fontColor=EDEAE2&amp;fontAlignY=50&amp;animation=none"/>
+    <img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:F5F2E9%2C100:E9E3D6&amp;height=190&amp;text=Haithm%20Al-Akhali&amp;fontFamily=Georgia&amp;fontSize=56&amp;fontColor=12161B&amp;fontAlignY=50&amp;animation=none" width="100%" alt="Haithm Al-Akhali — Technical Generalist Engineer"/>
   </picture>
 
   <picture>
