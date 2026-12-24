@@ -17,7 +17,7 @@
   </p>
 
   <p>
-    <a href="https://haithm-al-akhali.vercel.app/">Portfolio ↗</a> &nbsp;·&nbsp;
+    <a href="https://haithm-alakhali.me/">Portfolio ↗</a> &nbsp;·&nbsp;
     <a href="https://github.com/HAITHM-ALAKHALI">GitHub ↗</a> &nbsp;·&nbsp;
     <a href="https://www.linkedin.com/in/haithm-al-akhali-8b09552a9/">LinkedIn ↗</a> &nbsp;·&nbsp;
     <a href="mailto:haithmabdulwali.alakhali@gmail.com">Email ↗</a>
