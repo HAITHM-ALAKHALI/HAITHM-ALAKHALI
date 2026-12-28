@@ -1,0 +1,83 @@
+# Daily refresh of the GitHub profile cards and README.
+#
+# What this does:
+#   1. Refreshes public GitHub data (profile stats, languages, contributions).
+#   2. Regenerates the 20 SVG cards (dark + light) and README.md.
+#   3. Validates the generated output (XML, GitHub compatibility, data
+#      consistency, secrets scan) BEFORE any commit.
+#   4. Commits only when generated files actually changed, then pushes;
+#      retries a bounded rebase/push if the remote branch advanced.
+#
+# Data safety:
+#   - data/ snapshots are the fallback on API failure; a failed refresh never
+#     replaces valid committed data with empty or fabricated values.
+#   - README.md is generated from docs/README.template.md +
+#     scripts/config/profile.js; no manually edited file other than those two
+#     sources is rewritten.
+#
+# Permissions: contents:write is required ONLY so the bot can push updated
+# assets. GITHUB_TOKEN is used solely to raise GitHub API rate limits for
+# public data retrieval; no other secrets or scopes are needed.
+
+name: Refresh profile assets
+
+on:
+  schedule:
+    # 03:21 UTC daily (GitHub cron timing is approximate).
+    - cron: '21 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-assets
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+
+      - name: Use Node.js 24
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          package-manager-cache: false
+
+      - name: Refresh data and generate cards and README
+        run: node scripts/generate.js
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Validate generated output
+        run: node scripts/validate.js
+
+      - name: Commit and push only when generated files changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets data
+          if git diff --cached --quiet; then
+            echo "No generated changes to commit."
+            exit 0
+          fi
+          git commit -m "chore: refresh profile assets [skip ci]"
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            if [ "$attempt" -lt 3 ]; then
+              echo "Push attempt ${attempt} failed; rebasing on origin/main before retry."
+              git fetch origin main
+              git rebase origin/main
+              sleep "$((attempt * 5))"
+            fi
+          done
+          echo "Failed to push generated changes after 3 attempts." >&2
+          exit 1

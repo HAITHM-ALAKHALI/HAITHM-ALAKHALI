@@ -1,0 +1,118 @@
+{
+  "login": "HAITHM-ALAKHALI",
+  "profile": {
+    "public_repos": 10,
+    "public_gists": 0,
+    "followers": 1,
+    "following": 1,
+    "created_at": "2025-04-02T11:18:15Z"
+  },
+  "repositories": {
+    "public_count": 10,
+    "stars_received": 3,
+    "forks_received": 0,
+    "list": [
+      {
+        "name": "University-Academic-Resource-Platform",
+        "fork": false,
+        "archived": false,
+        "stars": 0,
+        "forks": 0,
+        "language": "TypeScript",
+        "pushed_at": "2026-12-17T20:05:04Z"
+      },
+      {
+        "name": "HAITHM-ALAKHALI.github.io",
+        "fork": false,
+        "archived": false,
+        "stars": 0,
+        "forks": 0,
+        "language": null,
+        "pushed_at": "2026-12-03T15:51:08Z"
+      },
+      {
+        "name": "HAITHM-ALAKHALI",
+        "fork": false,
+        "archived": false,
+        "stars": 1,
+        "forks": 0,
+        "language": null,
+        "pushed_at": "2026-12-02T22:22:39Z"
+      },
+      {
+        "name": "HR-Analytics-PowerBI-Dashboard",
+        "fork": false,
+        "archived": false,
+        "stars": 0,
+        "forks": 0,
+        "language": null,
+        "pushed_at": "2026-11-26T16:27:03Z"
+      },
+      {
+        "name": "virtual_mouse",
+        "fork": false,
+        "archived": false,
+        "stars": 1,
+        "forks": 0,
+        "language": "Python",
+        "pushed_at": "2026-11-03T13:21:07Z"
+      },
+      {
+        "name": "Drasty_BE",
+        "fork": false,
+        "archived": false,
+        "stars": 0,
+        "forks": 0,
+        "language": "PHP",
+        "pushed_at": "2026-10-27T13:01:42Z"
+      },
+      {
+        "name": "ai-virtual-mouse-release",
+        "fork": false,
+        "archived": false,
+        "stars": 0,
+        "forks": 0,
+        "language": null,
+        "pushed_at": "2026-10-09T15:37:07Z"
+      },
+      {
+        "name": "Magic-Square",
+        "fork": false,
+        "archived": false,
+        "stars": 1,
+        "forks": 0,
+        "language": "JavaScript",
+        "pushed_at": "2026-05-02T12:03:22Z"
+      },
+      {
+        "name": "Python-OOP-Online-Store",
+        "fork": false,
+        "archived": false,
+        "stars": 0,
+        "forks": 0,
+        "language": "Python",
+        "pushed_at": "2025-11-16T17:12:53Z"
+      },
+      {
+        "name": "Online-Store",
+        "fork": false,
+        "archived": false,
+        "stars": 0,
+        "forks": 0,
+        "language": "C++",
+        "pushed_at": "2025-11-16T16:49:00Z"
+      }
+    ]
+  },
+  "pull_requests": {
+    "authored_total": 0,
+    "source": "GitHub Search API",
+    "query": "author:HAITHM-ALAKHALI type:pr"
+  },
+  "issues": {
+    "authored_total": 0,
+    "source": "GitHub Search API",
+    "query": "author:HAITHM-ALAKHALI type:issue"
+  },
+  "fetched_at": "2026-12-19T11:58:27.711Z"
+}

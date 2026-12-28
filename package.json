@@ -1,0 +1,16 @@
+{
+  "name": "haithm-alakhali-profile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Generator for the contribution-square animated GitHub profile README of Haithm Al-Akhali.",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "generate": "node scripts/generate.js",
+    "generate:offline": "node scripts/generate.js --offline",
+    "validate": "node scripts/validate.js",
+    "portrait": "node scripts/tools/build-portrait.js"
+  }
+}

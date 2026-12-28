@@ -1,0 +1,62 @@
+{
+  "login": "HAITHM-ALAKHALI",
+  "public_repositories": 10,
+  "repos_with_language_data": [
+    "Drasty_BE",
+    "Magic-Square",
+    "Online-Store",
+    "Python-OOP-Online-Store",
+    "University-Academic-Resource-Platform",
+    "virtual_mouse"
+  ],
+  "repos_without_language_data": [
+    "HAITHM-ALAKHALI",
+    "HAITHM-ALAKHALI.github.io",
+    "HR-Analytics-PowerBI-Dashboard",
+    "ai-virtual-mouse-release"
+  ],
+  "per_repo": {
+    "University-Academic-Resource-Platform": {
+      "TypeScript": 709290,
+      "CSS": 12361,
+      "HTML": 2282,
+      "JavaScript": 616
+    },
+    "virtual_mouse": {
+      "Python": 87248,
+      "Jupyter Notebook": 71967
+    },
+    "Drasty_BE": {
+      "PHP": 197486,
+      "Blade": 82895,
+      "JavaScript": 458,
+      "CSS": 390
+    },
+    "Magic-Square": {
+      "JavaScript": 12515,
+      "CSS": 4863,
+      "HTML": 2070
+    },
+    "Python-OOP-Online-Store": {
+      "Python": 19962
+    },
+    "Online-Store": {
+      "C++": 44272,
+      "C": 14
+    }
+  },
+  "totals": {
+    "TypeScript": 709290,
+    "PHP": 197486,
+    "Python": 107210,
+    "Blade": 82895,
+    "Jupyter Notebook": 71967,
+    "C++": 44272,
+    "CSS": 17614,
+    "JavaScript": 13589,
+    "HTML": 4352,
+    "C": 14
+  },
+  "total_bytes": 1248689,
+  "fetched_at": "2026-12-19T11:58:30.820Z"
+}
