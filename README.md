@@ -10,8 +10,8 @@
 -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/header.svg?v=f1377013" />
-  <img src="assets/light/header.svg?v=18000053" alt="Pixel-art portrait of Haithm Abdulwali Al-Akhali rendered as contribution squares beside his name in animated pixel squares, with the headline Technical Generalist Engineer · Full-Stack Developer · AI &amp; Machine Learning Enthusiast · Researcher." width="860" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/header.svg?v=ebdb4d71" />
+  <img src="assets/light/header.svg?v=568e2437" alt="Typography-first editorial identity card for Haithm Abdulwali Al-Akhali: a large serif name, the full conventional name Haithm Abdulwali Al-Akhali, positioning as Technical Generalist Engineer, Full-Stack Developer, AI &amp; Machine Learning Enthusiast and Researcher, an engineering philosophy statement, and Sana’a University · Yemen · UTC+3 metadata." width="860" />
 </picture>
 
 <picture>

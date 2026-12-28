@@ -28,10 +28,12 @@ export const IDENTITY = Object.freeze({
   nameArabic: 'هيثم الأكحلي',
   handle: 'HAITHM-ALAKHALI',
   eyebrow: 'ENGINEERING DOSSIER / 2026',
-  nameLines: ['HAITHM', 'AL-AKHALI'],
-  headlineLines: [
-    'TECHNICAL GENERALIST ENGINEER · FULL-STACK DEVELOPER',
-    'AI & MACHINE LEARNING ENTHUSIAST · RESEARCHER',
+  nameLines: ['Haithm', 'Al-Akhali'],
+  positions: [
+    'Technical Generalist Engineer',
+    'Full-Stack Developer',
+    'AI & Machine Learning Enthusiast',
+    'Researcher',
   ],
   statementLines: [
     'I build complete systems — from interface to inference —',
@@ -469,8 +471,8 @@ export const LANGUAGE_GROUPS = Object.freeze([
 export const CARDS = Object.freeze([
   {
     slug: 'header',
-    title: 'Identity — pixel portrait and animated wordmark',
-    alt: 'Pixel-art portrait of Haithm Abdulwali Al-Akhali rendered as contribution squares beside his name in animated pixel squares, with the headline Technical Generalist Engineer · Full-Stack Developer · AI & Machine Learning Enthusiast · Researcher.',
+    title: 'Identity — typography-first editorial dossier',
+    alt: 'Typography-first editorial identity card for Haithm Abdulwali Al-Akhali: a large serif name, the full conventional name Haithm Abdulwali Al-Akhali, positioning as Technical Generalist Engineer, Full-Stack Developer, AI & Machine Learning Enthusiast and Researcher, an engineering philosophy statement, and Sana’a University · Yemen · UTC+3 metadata.',
   },
   {
     slug: 'about',

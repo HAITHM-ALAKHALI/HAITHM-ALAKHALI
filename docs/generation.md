@@ -9,7 +9,7 @@ runtime dependencies** (Node.js 24 LTS or newer; enforced by `package.json`
 
 | # | Slug (asset filename) | Content |
 |---|---|---|
-| 01 | `header` | Approved 44×52 pixel portrait + contribution-square wordmark, full name, headline, statement, meta |
+| 01 | `header` | Typography-first editorial identity: large two-line serif name, conventional full name, four positioning roles, engineering philosophy statement, Sana’a University · Yemen · UTC+3 meta (no portrait or pixel-art visualization) |
 | 02 | `about` | Simulated `git log` biography with a drawn gold trunk line |
 | 03 | `stack` | 29 verified technologies in 7 domains, local brand marks on dark chips |
 | 04 | `stats` | Authentic public GitHub stats + 1-square-per-contribution mosaic (green = real GitHub daily level) |
@@ -51,7 +51,8 @@ links) after Card 09 (GitHub, LinkedIn, Portfolio, ORCID, Kaggle, Email).
   stack categories, language grouping rules and card metadata.
 - `scripts/cards/*.js` — one renderer per card.
 - `scripts/lib/tokens.js` — design tokens (palettes, typography, layout).
-- `data/portrait.json` — **approved pixel portrait** (do not edit by hand).
+- `data/portrait.json` — retained approved portrait artifact, kept intact for
+  provenance (not rendered by Card 01; do not edit by hand).
 
 Generated files (rewritten by the generator): `README.md`, `assets/dark/*.svg`,
 `assets/light/*.svg`, `data/github-stats.json`, `data/languages.json`,
@@ -94,13 +95,20 @@ Checks include: all 20 SVGs exist and are well-formed; width/height/viewBox and
 dark/light parity; no scripts/styles/images/external references/event handlers;
 SMIL animation contract (`begin="0s"`, `fill="freeze"`, valid `keyTimes`);
 README structure, picture order, per-asset hashes, six-link HTML anchor row;
-data-snapshot consistency (totals, streaks, bytes, portrait grid); GitHub
+data-snapshot consistency (totals, streaks, bytes, retained portrait grid);
+Card 01 typography-first contract (no portrait/pixel-grid visualization); GitHub
 Actions workflow shape, Node-24 action pins, 10-minute timeout and permissions;
 and a secrets scan covering `scripts/`, `data/`, `assets/`, `.github/`, `docs/`,
 `README.md`, `package.json` and `.gitignore` (only `.git/`, `node_modules/` and
 local `previews/` are excluded). Exit code is non-zero on any failure.
 
-## Pixel portrait pipeline (one-time, local)
+## Retained portrait assets (not rendered on Card 01)
+
+Card 01 is typography-first and intentionally does not render the portrait.
+The previously approved `data/portrait.json`, `scripts/lib/portrait.js`, and
+local portrait tools remain in the repository untouched for provenance and
+compatibility; they are not used by the current Card 01 renderer. If you ever
+need to regenerate the retained artifact:
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File scripts/tools/sample-photo.ps1 -PhotoPath "<path-to-your-photo.jpg>"
@@ -109,7 +117,7 @@ node scripts/tools/build-portrait.js --out=data/portrait.json
 
 Replace `<path-to-your-photo.jpg>` with the path to your own source photo
 (keep the quotes if it contains spaces). The default crop window in
-`sample-photo.ps1` is tuned for the approved portrait; pass `-CropX`, `-CropY`,
+`sample-photo.ps1` is tuned for the retained portrait; pass `-CropX`, `-CropY`,
 `-CropW` and `-CropH` to match a different photo's dimensions.
 
 `sample-photo.ps1` (Windows/System.Drawing) crops and down-samples the source

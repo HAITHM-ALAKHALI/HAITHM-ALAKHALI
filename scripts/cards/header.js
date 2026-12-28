@@ -1,124 +1,100 @@
 /**
- * Card 01 — Identity header.
+ * Card 01 — Identity header (typography-first editorial dossier).
  *
- * Left: the approved 44x52 pixel portrait rendered as contribution squares
- *       (static; palette adapted for the theme via lib/portrait.js).
- * Right: pixel-font name "HAITHM / AL-AKHALI" drawn from contribution squares
- *        that sweep in left-to-right, then full name, headline, statement, meta.
+ * The opening page of an engineering dossier:
+ *   - gold eyebrow: ENGINEERING DOSSIER / 2026
+ *   - oversized two-line serif name as the primary visual anchor
+ *   - compact positioning ledger (four roles)
+ *   - fine editorial rule, full conventional name, philosophy statement, meta
  *
- * The approved data/portrait.json is used unchanged.
+ * No portrait, photograph, avatar, illustration or pixel-art visualization is
+ * rendered. The retained data/portrait.json artifact is intentionally not used
+ * by this card.
  */
 
 import { CARD, FONTS, TRACKING } from '../lib/tokens.js';
 import { cardChrome } from '../lib/chrome.js';
-import { fadeInAnim, group, num, rect, revealGroup, text } from '../lib/svg.js';
+import { drawAnim, el, line, rect, revealGroup, text } from '../lib/svg.js';
 import { renderCardDocument } from '../lib/card.js';
-import { layoutPixelText } from '../lib/pixel-font.js';
-import { adaptPalette } from '../lib/portrait.js';
 import { CARDS, IDENTITY } from '../config/profile.js';
 
 const W = CARD.width;
-const H = 352;
+const H = 360;
 const T = 3.0;
 
-const PANEL = { x: 28, y: 52, w: 239, h: 279, r: 10 };
-const MATRIX = { x: PANEL.x + 10, y: PANEL.y + 10, cell: 4, gap: 1, pitch: 5 };
+const LEFT = CARD.pad;
+const RIGHT = W - CARD.pad;
 
-const COL_X = 298;
-const NAME = { cell: 5, gap: 2, pitch: 7, top: 80, lineGap: 10, bandCols: 4 };
+const EYEBROW = { y: 67, squareY: 58.5 };
+const NAME = { x: LEFT - 1, size: 86, line1Y: 154, line2Y: 232, tracking: -0.8 };
+const PANEL = { x: 544, y: 86, w: 288, h: 150, r: 10, pad: 16 };
+const RULE_Y = 262;
+const BOTTOM = { fullNameY: 294, metaY: 294, statement1Y: 320, statementLineGap: 17 };
 
-function renderPortrait({ t, themeName, portrait }) {
-  const colors = adaptPalette(portrait.palette, themeName);
-  const { x, y, cell, gap, pitch } = MATRIX;
-  const width = portrait.cols * pitch - gap;
-  const height = portrait.rows * pitch - gap;
+function renderPositioningPanel({ t }) {
+  const x = PANEL.x + PANEL.pad;
+  const right = PANEL.x + PANEL.w - PANEL.pad;
+  const headerY = PANEL.y + 22;
+  const dividerY = PANEL.y + 30;
+  const firstRowY = PANEL.y + 53;
+  const rowPitch = 26;
 
-  const pattern = [
-    `<pattern id="portraitEmpty" width="${pitch}" height="${pitch}" patternUnits="userSpaceOnUse">`,
-    `<rect width="${cell}" height="${cell}" rx="1" fill="${t.portraitEmpty}"/>`,
-    '</pattern>',
+  const rows = IDENTITY.positions
+    .map((position, i) => {
+      const rowY = firstRowY + i * rowPitch;
+      return [
+        text(x, rowY, String(i + 1).padStart(2, '0'), {
+          size: 8.4,
+          fill: t.accent,
+          weight: 700,
+          tracking: 0.6,
+        }),
+        text(x + 24, rowY, position.toUpperCase(), {
+          size: 10.4,
+          fill: t.text,
+          weight: 600,
+          tracking: 0.4,
+        }),
+      ].join('');
+    })
+    .join('');
+
+  return [
+    rect(PANEL.x, PANEL.y, PANEL.w, PANEL.h, {
+      rx: PANEL.r,
+      fill: t.surface,
+      stroke: t.borderSoft,
+      'stroke-width': 1,
+    }),
+    text(x, headerY, 'PROFESSIONAL POSITIONING', {
+      size: 8.4,
+      fill: t.muted,
+      weight: 700,
+      tracking: 1.05,
+    }),
+    text(right, headerY, `${String(IDENTITY.positions.length).padStart(2, '0')} ROLES`, {
+      size: 8.2,
+      fill: t.faint,
+      weight: 600,
+      tracking: 0.8,
+      anchor: 'end',
+    }),
+    line(x, dividerY, right, dividerY, { stroke: t.hairline, 'stroke-width': 1 }),
+    rows,
   ].join('');
-
-  const buckets = Array.from({ length: portrait.palette.length }, () => []);
-  for (let r = 0; r < portrait.rows; r++) {
-    for (let c = 0; c < portrait.cols; c++) {
-      const v = portrait.cells[r * portrait.cols + c];
-      if (v >= 0) buckets[v].push([c, r]);
-    }
-  }
-
-  const layer = buckets
-    .map((cells, i) => {
-      if (cells.length === 0) return '';
-      const uses = cells
-        .map(([c, r]) => `<use href="#portraitSq" x="${x + c * pitch}" y="${y + r * pitch}"/>`)
-        .join('');
-      return group({ fill: colors[i] }, uses);
-    })
-    .join('');
-
-  return {
-    defs: `${pattern}<rect id="portraitSq" width="${cell}" height="${cell}" rx="1"/>`,
-    svg: [
-      rect(PANEL.x, PANEL.y, PANEL.w, PANEL.h, {
-        rx: PANEL.r,
-        fill: t.surface,
-        stroke: t.borderSoft,
-        'stroke-width': 1,
-      }),
-      rect(x, y, width, height, { fill: 'url(#portraitEmpty)' }),
-      layer,
-    ].join(''),
-  };
 }
 
-function renderNameSquares(t) {
-  const line1 = layoutPixelText(IDENTITY.nameLines[0]);
-  const line2 = layoutPixelText(IDENTITY.nameLines[1]);
-  const line1Y = NAME.top;
-  const line2Y = line1Y + 7 * NAME.pitch + NAME.lineGap;
-
-  const bands = new Map();
-  const addLine = (layout, yBase) => {
-    for (const [col, row] of layout.cells) {
-      const band = Math.floor(col / NAME.bandCols);
-      if (!bands.has(band)) bands.set(band, []);
-      bands.get(band).push(
-        `<use href="#nameSq" x="${COL_X + col * NAME.pitch}" y="${yBase + row * NAME.pitch}"/>`,
-      );
-    }
-  };
-  addLine(line1, line1Y);
-  addLine(line2, line2Y);
-
-  return [...bands.keys()]
-    .sort((a, b) => a - b)
-    .map((band) => {
-      const delay = 0.65 + band * 0.08;
-      return group(
-        { fill: t.text },
-        `${fadeInAnim({ delay, fade: 0.34, total: T })}${bands.get(band).join('')}`,
-      );
-    })
-    .join('');
-}
-
-function render({ themeName, t, data }) {
+function render({ themeName, t }) {
   const meta = CARDS.find((c) => c.slug === 'header');
-  const portrait = data.portrait;
-  const p = renderPortrait({ t, themeName, portrait });
-  const nameDefs = `<rect id="nameSq" width="${NAME.cell}" height="${NAME.cell}" rx="1.2"/>`;
-
-  const panelBody = p.svg;
-  const nameSquares = renderNameSquares(t);
 
   const eyebrow = revealGroup({
-    delay: 0.12,
-    fade: 0.4,
+    delay: 0.1,
+    fade: 0.35,
     total: T,
+    rise: 2,
     children: [
-      rect(COL_X, 57.5, 6, 6, { rx: 1.5, fill: t.accent }),
-      text(COL_X + 15, 66, IDENTITY.eyebrow, {
+      rect(LEFT, EYEBROW.squareY, 6, 6, { rx: 1.5, fill: t.accent }),
+      text(LEFT + 15, EYEBROW.y, IDENTITY.eyebrow, {
         size: 10.5,
         fill: t.accent,
         weight: 600,
@@ -127,74 +103,112 @@ function render({ themeName, t, data }) {
     ].join(''),
   });
 
-  const fullName = revealGroup({
-    delay: 1.8,
+  const name = IDENTITY.nameLines
+    .slice(0, 2)
+    .map((lineText, i) =>
+      revealGroup({
+        delay: 0.22 + i * 0.14,
+        fade: 0.5,
+        total: T,
+        rise: 8,
+        children: text(NAME.x, i === 0 ? NAME.line1Y : NAME.line2Y, lineText, {
+          size: NAME.size,
+          fill: t.text,
+          family: FONTS.display,
+          tracking: NAME.tracking,
+        }),
+      }),
+    )
+    .join('');
+
+  const panel = revealGroup({
+    delay: 0.52,
     fade: 0.45,
     total: T,
+    rise: 5,
+    children: renderPositioningPanel({ t }),
+  });
+
+  const accentRule = el(
+    'line',
+    {
+      x1: LEFT,
+      y1: RULE_Y,
+      x2: LEFT + 72,
+      y2: RULE_Y,
+      stroke: t.accent,
+      'stroke-width': 1.3,
+      pathLength: 1,
+      'stroke-dasharray': 1,
+    },
+    drawAnim({ delay: 0.62, draw: 0.5, total: T }),
+  );
+  const hairline = el(
+    'line',
+    {
+      x1: LEFT + 72,
+      y1: RULE_Y,
+      x2: RIGHT,
+      y2: RULE_Y,
+      stroke: t.hairline,
+      'stroke-width': 1,
+      pathLength: 1,
+      'stroke-dasharray': 1,
+    },
+    drawAnim({ delay: 0.72, draw: 0.65, total: T }),
+  );
+
+  const fullName = revealGroup({
+    delay: 0.78,
+    fade: 0.4,
+    total: T,
     rise: 4,
-    children: text(COL_X, 210, IDENTITY.fullName, {
-      size: 18.5,
+    children: text(LEFT, BOTTOM.fullNameY, IDENTITY.fullName, {
+      size: 21,
       fill: t.text,
       family: FONTS.display,
       tracking: 0.2,
     }),
   });
 
-  const headline = IDENTITY.headlineLines
-    .map((line, i) =>
-      revealGroup({
-        delay: 1.95 + i * 0.1,
-        fade: 0.4,
-        total: T,
-        rise: 4,
-        children: text(COL_X, 234 + i * 18, line, {
-          size: 10.6,
-          fill: t.accent,
-          weight: 600,
-          tracking: 1.25,
-        }),
-      }),
-    )
-    .join('');
+  const metaLine = revealGroup({
+    delay: 0.86,
+    fade: 0.4,
+    total: T,
+    children: text(RIGHT, BOTTOM.metaY, IDENTITY.meta, {
+      size: 9.4,
+      fill: t.muted,
+      weight: 600,
+      tracking: 1.1,
+      anchor: 'end',
+    }),
+  });
 
   const statement = IDENTITY.statementLines
-    .map((line, i) =>
+    .map((lineText, i) =>
       revealGroup({
-        delay: 2.2 + i * 0.1,
+        delay: 0.94 + i * 0.1,
         fade: 0.4,
         total: T,
         rise: 3,
-        children: text(COL_X, 276 + i * 17, line, {
-          size: 12.1,
+        children: text(LEFT, BOTTOM.statement1Y + i * BOTTOM.statementLineGap, lineText, {
+          size: 12.2,
           fill: t.textSoft,
         }),
       }),
     )
     .join('');
 
-  const metaLine = revealGroup({
-    delay: 2.45,
-    fade: 0.4,
-    total: T,
-    children: text(COL_X, 319, IDENTITY.meta, {
-      size: 9.2,
-      fill: t.faint,
-      weight: 600,
-      tracking: 1.2,
-    }),
-  });
-
-  // Full-name composition for screen readers is carried by title/desc;
-  // the pixel wordmark spells HAITHM / AL-AKHALI.
   const body = [
-    cardChrome({ t, index: '01', label: 'IDENTITY', right: 'PIXEL GRID 44×52 · 12 COLORS' }),
-    panelBody,
+    cardChrome({ t, index: '01', label: 'IDENTITY', right: 'PROFILE / 2026' }),
     eyebrow,
-    group({ fill: t.text }, nameSquares),
+    name,
+    panel,
+    accentRule,
+    hairline,
     fullName,
-    headline,
-    statement,
     metaLine,
+    statement,
   ].join('');
 
   return renderCardDocument({
@@ -202,9 +216,8 @@ function render({ themeName, t, data }) {
     width: W,
     height: H,
     themeName,
-    title: `Identity — ${IDENTITY.fullName} (pixel portrait and square wordmark, ${themeName})`,
+    title: `Identity — ${IDENTITY.fullName} (typography-first editorial dossier, ${themeName})`,
     desc: meta.alt,
-    extraDefs: p.defs + nameDefs,
     body,
   });
 }

@@ -12,7 +12,8 @@
  *       begin="0s", fill="freeze", valid keyTimes counts and ordering
  *   - data snapshots are internally consistent (no fabricated numbers)
  *   - language distribution fills exactly 100 squares
- *   - portrait artifact integrity (44x52, 12 colors)
+ *   - retained portrait artifact integrity (44x52, 12 colors; not rendered)
+ *   - Card 01 is typography-first: no portrait or pixel-grid visualization
  *   - no token-like secrets in scripts, data, docs, config or generated assets
  */
 
@@ -25,8 +26,9 @@ import {
 import { join, relative, resolve } from 'node:path';
 import { CARD_MODULES } from './cards/index.js';
 import { computeLanguageDistribution } from './lib/languages.js';
-import { LANGUAGE_GROUPS, CARDS, LINKS } from './config/profile.js';
+import { LANGUAGE_GROUPS, CARDS, IDENTITY, LINKS } from './config/profile.js';
 import { contentHash, TEMPLATE_REL } from './lib/readme.js';
+import { esc } from './lib/svg.js';
 
 const ROOT = resolve(import.meta.dirname, '..');
 let checks = 0;
@@ -195,6 +197,38 @@ for (const mod of CARD_MODULES) {
       `${mod.slug}: dark/light geometry differ (${dark.width}x${dark.height} vs ${light.width}x${light.height})`,
     );
   }
+}
+
+/* ── 1b. Card 01 identity contract (typography-first) ─────── */
+
+for (const themeName of ['dark', 'light']) {
+  const rel = `assets/${themeName}/header.svg`;
+  if (!check(existsSync(resolve(ROOT, rel)), `${rel} is missing`)) continue;
+  const svg = readFileSync(resolve(ROOT, rel), 'utf8');
+  check(
+    !/portraitSq|portraitEmpty|nameSq|PIXEL GRID|44×52|44x52|pixel[- ]art/i.test(svg),
+    `${rel}: identity card must not contain the pixel-art portrait or pixel-grid visualization`,
+  );
+  check(
+    svg.includes(esc(IDENTITY.eyebrow)) &&
+      svg.includes(esc(IDENTITY.fullName)) &&
+      svg.includes(esc(IDENTITY.meta)),
+    `${rel}: identity card is missing eyebrow, full name or meta`,
+  );
+  check(
+    IDENTITY.nameLines.length === 2 && IDENTITY.nameLines.every((nameLine) => svg.includes(esc(nameLine))),
+    `${rel}: identity card is missing the large two-line name typography`,
+  );
+  check(
+    Array.isArray(IDENTITY.positions) &&
+      IDENTITY.positions.length === 4 &&
+      IDENTITY.positions.every((position) => svg.includes(esc(position.toUpperCase()))),
+    `${rel}: identity card is missing the four positioning roles`,
+  );
+  check(
+    IDENTITY.statementLines.every((statementLine) => svg.includes(esc(statementLine))),
+    `${rel}: identity card is missing the engineering philosophy statement`,
+  );
 }
 
 /* ── 2. Data snapshots ─────────────────────────────────────── */
