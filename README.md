@@ -25,18 +25,18 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/stats.svg?v=e578336c" />
-  <img src="assets/light/stats.svg?v=0ba78697" alt="Authentic GitHub statistics rendered with contribution squares: public repositories, stars received, followers, following, pull requests, issues, and a mosaic of one square per public contribution colored by its daily GitHub level." width="860" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/stats.svg?v=28608342" />
+  <img src="assets/light/stats.svg?v=74cc13cb" alt="Authentic GitHub statistics rendered with contribution squares: public repositories, stars received, followers, following, pull requests, issues, and a mosaic of one square per public contribution colored by its daily GitHub level." width="860" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/languages.svg?v=85875dbc" />
-  <img src="assets/light/languages.svg?v=b91cae06" alt="A 100-square grid where each square is 1% of the displayed language byte distribution across public repositories, with a colour-coded legend, byte shares, and a note that bytes measure code volume rather than development time or proficiency." width="860" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/languages.svg?v=842fc782" />
+  <img src="assets/light/languages.svg?v=9969da0d" alt="A 100-square grid where each square is 1% of the displayed language byte distribution across public repositories, with a colour-coded legend, byte shares, and a note that bytes measure code volume rather than development time or proficiency." width="860" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/activity.svg?v=b321c393" />
-  <img src="assets/light/activity.svg?v=3e2cb303" alt="Two yearly contribution heatmaps (2026 and 2025) built from real GitHub calendar data, with tiles for lifetime public contributions, active days, longest streak and current streak; days before the account existed are marked as no history." width="860" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/activity.svg?v=60149518" />
+  <img src="assets/light/activity.svg?v=8eaa9110" alt="Two yearly contribution heatmaps (2026 and 2025) built from real GitHub calendar data, with tiles for lifetime public contributions, active days, longest streak and current streak; days before the account existed are marked as no history." width="860" />
 </picture>
 
 <picture>

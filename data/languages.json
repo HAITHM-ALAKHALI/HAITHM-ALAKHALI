@@ -3,6 +3,7 @@
   "public_repositories": 10,
   "repos_with_language_data": [
     "Drasty_BE",
+    "HAITHM-ALAKHALI",
     "Magic-Square",
     "Online-Store",
     "Python-OOP-Online-Store",
@@ -10,12 +11,15 @@
     "virtual_mouse"
   ],
   "repos_without_language_data": [
-    "HAITHM-ALAKHALI",
     "HAITHM-ALAKHALI.github.io",
     "HR-Analytics-PowerBI-Dashboard",
     "ai-virtual-mouse-release"
   ],
   "per_repo": {
+    "HAITHM-ALAKHALI": {
+      "JavaScript": 178941,
+      "PowerShell": 3737
+    },
     "University-Academic-Resource-Platform": {
       "TypeScript": 709290,
       "CSS": 12361,
@@ -48,15 +52,16 @@
   "totals": {
     "TypeScript": 709290,
     "PHP": 197486,
+    "JavaScript": 192530,
     "Python": 107210,
     "Blade": 82895,
     "Jupyter Notebook": 71967,
     "C++": 44272,
     "CSS": 17614,
-    "JavaScript": 13589,
     "HTML": 4352,
+    "PowerShell": 3737,
     "C": 14
   },
-  "total_bytes": 1248689,
-  "fetched_at": "2026-12-19T11:58:30.820Z"
+  "total_bytes": 1431367,
+  "fetched_at": "2026-12-29T11:06:20.003Z"
 }
