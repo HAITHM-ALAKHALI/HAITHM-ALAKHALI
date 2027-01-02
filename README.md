@@ -25,8 +25,8 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/stats.svg?v=eb684c75" />
-  <img src="assets/light/stats.svg?v=486e8bcd" alt="Authentic GitHub statistics rendered with contribution squares: public repositories, stars received, followers, following, pull requests, issues, and a mosaic of one square per public contribution colored by its daily GitHub level." width="860" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/stats.svg?v=f7d0d299" />
+  <img src="assets/light/stats.svg?v=72b8eb67" alt="Authentic GitHub statistics rendered with contribution squares: public repositories, stars received, followers, following, pull requests, issues, and a mosaic of one square per public contribution colored by its daily GitHub level." width="860" />
 </picture>
 
 <picture>
@@ -35,8 +35,8 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/activity.svg?v=67645e81" />
-  <img src="assets/light/activity.svg?v=66acec0f" alt="Two yearly contribution heatmaps (2026 and 2025) built from real GitHub calendar data, with tiles for lifetime public contributions, active days, longest streak and current streak; days before the account existed are marked as no history." width="860" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/activity.svg?v=f18b2302" />
+  <img src="assets/light/activity.svg?v=7244419b" alt="Two yearly contribution heatmaps (2026 and 2025) built from real GitHub calendar data, with tiles for lifetime public contributions, active days, longest streak and current streak; days before the account existed are marked as no history." width="860" />
 </picture>
 
 <picture>
